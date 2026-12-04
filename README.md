@@ -1,11 +1,11 @@
 # Ultra C
 
-An IPTV player for LG webOS TVs (Xtream playlists). Version 1.0.2.
+An IPTV player for LG webOS TVs (Xtream and M3U playlists). Version 1.0.3.
 
 ## Install
 1. Turn on Developer Mode on the TV and install Homebrew Channel.
 2. Homebrew Channel › Settings › Add repository: `https://dnick90.github.io/ultra-c-apps/apps.json`
-3. Install **Ultra C** from the list and enter your provider's details.
+3. Install **Ultra C** from the list and enter your provider's Xtream details or M3U link.
 
 ## Terms of use
 _Last updated: 4 December 2026_
