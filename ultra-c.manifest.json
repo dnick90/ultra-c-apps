@@ -1,15 +1,15 @@
 {
   "id": "com.ultraglass.c",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "web",
   "title": "Ultra C",
   "appDescription": "IPTV player for Xtream playlists. Player only: no channels or content included.",
   "iconUri": "https://dnick90.github.io/ultra-c-apps/icon.png",
   "sourceUrl": "https://dnick90.github.io/ultra-c-apps/",
   "rootRequired": false,
-  "ipkUrl": "https://dnick90.github.io/ultra-c-apps/com.ultraglass.c_1.0.0_all.ipk",
-  "ipkSize": 1467338,
+  "ipkUrl": "https://dnick90.github.io/ultra-c-apps/com.ultraglass.c_1.0.1_all.ipk",
+  "ipkSize": 1467366,
   "ipkHash": {
-    "sha256": "4da259fe25fd5c22ba8ee9ee5643552b8b403ffb914e6855ee8d54dc7b740cd9"
+    "sha256": "a2ff01258d5728302e303fd8c0d60d9e377fbfc1a2c9ecf1996a47d44de6b41d"
   }
 }
