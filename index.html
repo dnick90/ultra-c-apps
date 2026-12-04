@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install Ultra C</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, practical quick-start card that ships in a TV box.
+   IDEA: the setup card: three stages on one rail, numbered steps with hanging numbers.
+   PICTURE: a TV screen showing the three stages (Developer Mode → Homebrew Channel → Ultra C).
+   COLOUR and TYPE: deep sea ground, sky accents, signal pink for warnings; Hanken Grotesk.
+   LAYOUT: hero with title + TV picture, then stage bands, then the licence, upkeep, help, terms. */
+:root{color-scheme:light dark;--bg:light-dark(#f5f8fb,#0a2540);--band:light-dark(#ffffff,#0d2c4b);--ink:light-dark(#0a2540,#f2f7fc);--dim:light-dark(#4a5d73,#a9bfd6);--sky:light-dark(#0b6fb8,#8fd3ff);--pink:#ff5c8a;--line:light-dark(#d8e2ec,#1e4468)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1120px;margin:0 auto}
+h1{font-weight:300;font-size:clamp(36px,5vw,52px);line-height:1.05;margin:0 0 14px;text-wrap:balance}
+h2{font-weight:600;font-size:28px;line-height:1.15;margin:0 0 6px}
+.lead{font-size:17px;color:var(--dim);max-width:60ch;margin:0 0 18px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.need{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.need li{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--dim)}
+.tv{width:100%;height:auto;display:block}
+.alt{background:var(--band);border-block:1px solid var(--line)}
+.stage{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(16px,4vw,48px)}
+.stage .tag{color:var(--sky);font-weight:600;font-size:15px}
+.stage p.sub{color:var(--dim);margin:0}
+ol.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:18px}
+ol.steps>li{counter-increment:s;position:relative;padding-left:56px}
+ol.steps>li::before{content:counter(s);position:absolute;left:0;top:-4px;font-weight:300;font-size:36px;line-height:1;color:var(--sky);width:40px;text-align:right}
+ol.steps b{font-weight:600}
+.repo{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:10px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.repo code{font:15px/1.4 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;flex:1 1 260px}
+button{font:600 15px "Hanken Grotesk",sans-serif;min-height:44px;padding:0 18px;border-radius:10px;border:0;background:var(--sky);color:light-dark(#fff,#0a2540);cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+a{color:var(--sky)}
+.note{border-left:4px solid var(--pink);padding:10px 14px;margin-top:14px;background:color-mix(in srgb,var(--pink) 8%,transparent);border-radius:0 10px 10px 0}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 40px}
+.qa dt{font-weight:600;margin-top:14px}.qa dd{margin:4px 0 0;color:var(--dim)}
+.small{font-size:14px;color:var(--dim)}
+@media(max-width:820px){.hero,.stage,.grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap hero">
+  <div>
+    <h1>Install Ultra C on your LG TV</h1>
+    <p class="lead">About 20 minutes, once. After that the app installs and updates from the TV itself, and your licence arrives by itself when it's ready.</p>
+    <ul class="need"><li>LG TV with webOS</li><li>A computer on the same Wi-Fi</li><li>A free LG developer account</li><li>Your IPTV provider's Xtream details</li></ul>
+  </div>
+  <svg class="tv" viewBox="0 0 560 360" role="img" aria-label="A TV showing the three stages: Developer Mode, Homebrew Channel, Ultra C">
+    <rect x="20" y="16" width="520" height="300" rx="18" fill="#0a2540" stroke="#1e4468" stroke-width="4"/>
+    <rect x="36" y="32" width="488" height="268" rx="8" fill="#0d3357"/>
+    <path d="M36 220 Q200 170 330 200 T524 180 V300 H36Z" fill="#0f3d66"/>
+    <rect x="240" y="316" width="80" height="14" fill="#1e4468"/><rect x="190" y="328" width="180" height="10" rx="5" fill="#1e4468"/>
+    <g font-family="Hanken Grotesk, sans-serif" text-anchor="middle">
+      <g><rect x="62" y="96" width="124" height="124" rx="18" fill="#163f66"/><text x="124" y="166" font-size="34" fill="#8fd3ff">{ }</text><text x="124" y="248" font-size="15" fill="#cfe2f3">Developer Mode</text></g>
+      <path d="M196 158 H230" stroke="#8fd3ff" stroke-width="3" stroke-dasharray="4 5"/>
+      <g><rect x="240" y="96" width="124" height="124" rx="18" fill="#163f66"/><path d="M276 176 L302 132 L328 176Z" fill="none" stroke="#8fd3ff" stroke-width="4" stroke-linejoin="round"/><text x="302" y="248" font-size="15" fill="#cfe2f3">Homebrew Channel</text></g>
+      <path d="M374 158 H408" stroke="#8fd3ff" stroke-width="3" stroke-dasharray="4 5"/>
+      <g><rect x="418" y="96" width="92" height="124" rx="18" fill="#ff5c8a"/><text x="464" y="172" font-size="44" font-weight="700" fill="#fff">U</text><text x="464" y="248" font-size="15" fill="#fff">Ultra C</text></g>
+    </g>
+  </svg>
+</div></header>
+
+<section class="band alt"><div class="wrap stage">
+  <div><div class="tag">Stage 1 · on the TV</div><h2>Turn on Developer Mode</h2><p class="sub">This is LG's own tool for installing apps that aren't in the LG store. No rooting, nothing is changed on the TV.</p></div>
+  <ol class="steps">
+    <li>On your computer, create a free account at <a href="https://webostv.developer.lge.com">webostv.developer.lge.com</a> (<b>Sign up</b>).</li>
+    <li>On the TV, open the <b>LG Content Store</b>, search for <b>Developer Mode</b> and install it.</li>
+    <li>Open Developer Mode and sign in with the account from step 1.</li>
+    <li>Switch <b>Dev Mode Status</b> on. The TV restarts.</li>
+    <li>Open Developer Mode again and switch <b>Key Server</b> on. Keep this screen handy: it shows the TV's IP address and a passphrase you'll need next.</li>
+  </ol>
+</div></section>
+
+<section class="band"><div class="wrap stage">
+  <div><div class="tag">Stage 2 · on the computer</div><h2>Install Homebrew Channel</h2><p class="sub">A free, open-source app store for LG TVs. You use the computer only this once.</p></div>
+  <ol class="steps">
+    <li>Download <b>webOS Dev Manager</b> for Windows, Mac or Linux from <a href="https://github.com/webosbrew/dev-manager-desktop/releases">its releases page</a> and open it.</li>
+    <li>Add your TV: enter the <b>IP address</b> and <b>passphrase</b> shown in the TV's Developer Mode app.</li>
+    <li>Download the latest Homebrew Channel <b>.ipk</b> from <a href="https://github.com/webosbrew/webos-homebrew-channel/releases">its releases page</a>.</li>
+    <li>In Dev Manager open <b>Apps</b>, choose <b>Install</b> and pick that .ipk. <b>Homebrew Channel</b> appears in the TV's app list.</li>
+  </ol>
+</div></section>
+
+<section class="band alt"><div class="wrap stage">
+  <div><div class="tag">Stage 3 · on the TV</div><h2>Install Ultra C</h2><p class="sub">From here on everything happens with the remote.</p></div>
+  <ol class="steps">
+    <li>Open <b>Homebrew Channel</b>, select the <b>gear</b> (Settings), then <b>Add repository</b>, and enter exactly:
+      <div class="repo"><code id="repo">https://dnick90.github.io/ultra-c-apps/apps.json</code><button id="copy" type="button">Copy</button></div></li>
+    <li>Go back and refresh. <b>Ultra C</b> appears at the top of the list. Select it and choose <b>Install</b>, then <b>Launch</b>.</li>
+    <li>Ultra C asks for your provider's <b>server address</b>, <b>username</b> and <b>password</b> (OK on a field opens the keyboard). Choose <b>Connect</b>: it checks them and loads your channels.</li>
+  </ol>
+</div></section>
+
+<section class="band"><div class="wrap stage">
+  <div><div class="tag">Your licence</div><h2>One free hour, then unlock</h2><p class="sub">The hour counts only while the app is on screen.</p></div>
+  <ol class="steps">
+    <li>When the free hour is used up, Ultra C locks and shows this TV's <b>MAC address</b> (wired and Wi-Fi; either one works). You can also find it in the TV menu: <b>Settings › General › About This TV</b>, or under Network.</li>
+    <li>Send the MAC address to the person who sold you Ultra C, with your payment by PayPal (<b>Goods &amp; Services</b>).</li>
+    <li>Once your licence is published, the app <b>unlocks by itself</b>: within a minute if the lock screen is open, or the next time you open the app. Nothing to reinstall.</li>
+  </ol>
+  <div></div>
+  <p class="note">A licence is for <b>this TV only</b>. Check during the free hour that Ultra C works with your TV and your provider: once the licence is issued, payments are final.</p>
+</div></section>
+
+<section class="band alt"><div class="wrap grid2">
+  <div>
+    <h2>Keep it running</h2>
+    <ul>
+      <li><b>Every few weeks</b>, open the <b>Developer Mode</b> app and press <b>Extend</b>. A session lasts up to 1000 hours (about 41 days); if it runs out, LG removes Homebrew Channel and Ultra C.</li>
+      <li>If that happens: switch Developer Mode on again and repeat stages 2 and 3. Your licence comes back by itself; you'll enter your provider's details again.</li>
+      <li><b>Updates</b> show up in Homebrew Channel: select Ultra C and choose <b>Update</b>. Your settings stay.</li>
+    </ul>
+  </div>
+  <div>
+  <h2>If something doesn't work</h2>
+  <dl class="qa">
+    <dt>Ultra C isn't in the Homebrew Channel list</dt><dd>Check the repository address letter by letter, then refresh the list.</dd>
+    <dt>"Could not reach the server" or "Wrong username or password"</dt><dd>Check the details your provider gave you, including <code>http://</code> or <code>https://</code> and the port.</dd>
+    <dt>The lock screen doesn't unlock</dt><dd>Make sure the TV is online and open the app again. If it still stays locked, check that the MAC you sent matches the one on the lock screen.</dd>
+    <dt>A channel doesn't play</dt><dd>Settings › Live TV › TV video player: switch it off to use the app's own player.</dd>
+  </dl>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <h2>Terms in short</h2>
+  <p class="lead">Ultra C is a player only: it includes no channels, playlists or content. Use it only for legal purposes and with content you are authorised to watch. Logos, team names and trademarks shown in the app belong to their owners. Your provider's details stay on your TV, and there is no account, advertising or tracking.</p>
+  <p class="small">Full terms: in the app under Settings › About, and at <a href="https://github.com/dnick90/ultra-c-apps#terms-of-use">github.com/dnick90/ultra-c-apps</a>. LG and webOS are trademarks of LG Electronics; Homebrew Channel and webOS Dev Manager are independent open-source projects.</p>
+</div></footer>
+<script>{
+  const b = document.getElementById('copy'), t = document.getElementById('repo').textContent;
+  b.addEventListener('click', async () => { try { await navigator.clipboard.writeText(t); b.textContent = 'Copied'; } catch { b.textContent = 'Select and copy'; } setTimeout(() => b.textContent = 'Copy', 2000); });
+}</script>
+</body>
+</html>
