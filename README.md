@@ -1,6 +1,6 @@
 # Ultra C
 
-An IPTV player for LG webOS TVs (Xtream playlists). Version 1.0.1.
+An IPTV player for LG webOS TVs (Xtream playlists). Version 1.0.2.
 
 ## Install
 1. Turn on Developer Mode on the TV and install Homebrew Channel.
@@ -23,7 +23,7 @@ You agree not to use it to stream copyrighted content without the rights holder'
 
 **Player only.** Ultra C is a media player. It does not provide, host, sell or include any TV channels, playlists, streams or other content, and it is not affiliated with any IPTV provider. You add your own provider's details and are responsible for the content you access through them.
 
-**Logos and trademarks.** Channel logos, team names and crests, league and competition names, and all other logos and trademarks shown in the app belong to their respective owners. They are shown only to identify channels and events. Their use implies no affiliation with, or endorsement by, their owners. LG and webOS are trademarks of LG Electronics.
+**Logos and trademarks.** Channel logos, team, league and competition names, and all other logos and trademarks shown in the app belong to their respective owners. They are shown only to identify channels and events. Their use implies no affiliation with, or endorsement by, their owners. LG and webOS are trademarks of LG Electronics.
 
 **Trial, licence and payment.** Ultra C can be tried for one hour of use. A licence is for one TV, identified by its MAC address; it cannot be moved to another TV or passed on. Check during the trial that the app works with your TV and provider: once your licence is issued, payments are final, unless the licence does not work on the TV it was issued for. Payment does not buy any content.
 
