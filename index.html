@@ -42,6 +42,7 @@ a{color:var(--sky)}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 40px}
 .qa dt{font-weight:600;margin-top:14px}.qa dd{margin:4px 0 0;color:var(--dim)}
 .small{font-size:14px;color:var(--dim)}
+.tlink{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid currentColor;font-weight:600;text-decoration:none}
 .notice{background:color-mix(in srgb,var(--pink) 7%,var(--band));border-block:1px solid color-mix(in srgb,var(--pink) 35%,transparent)}
 .dont{margin:0 0 16px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px}
 .dont li{position:relative;padding-left:26px}
@@ -56,6 +57,7 @@ a{color:var(--sky)}
     <h1>Install Ultra C on your LG TV</h1>
     <p class="lead">About 20 minutes, once. After that the app installs and updates from the TV itself, and your licence arrives by itself when it's ready.</p>
     <ul class="need"><li>LG TV with webOS</li><li>A computer on the same Wi-Fi</li><li>A free LG developer account</li><li>Your IPTV provider's Xtream details or M3U playlist link</li></ul>
+    <p class="small"><a href="https://github.com/dnick90/ultra-c-apps#terms-of-use">Terms of Use</a> · player only, no channels or content included</p>
   </div>
   <svg class="tv" viewBox="0 0 560 360" role="img" aria-label="A TV showing the three stages: Developer Mode, Homebrew Channel, Ultra C">
     <rect x="20" y="16" width="520" height="300" rx="18" fill="#0a2540" stroke="#1e4468" stroke-width="4"/>
@@ -82,6 +84,7 @@ a{color:var(--sky)}
     <li>You supply your own content, from a provider you choose.</li>
   </ul>
   <p class="small"><b>Copies and sellers:</b> Ultra C is published only on this site. Any website, seller or app that uses the Ultra C name or look to sell IPTV subscriptions, channel packages or "Ultra C with channels" is not connected with us. We don't recognise or support any purchase made through them, and an Ultra C licence never includes channels or content.</p>
+  <p><a class="tlink" href="https://github.com/dnick90/ultra-c-apps#terms-of-use">Read the full Terms of Use →</a></p>
 </div></section>
 
 <section class="band alt"><div class="wrap stage">
@@ -152,7 +155,7 @@ a{color:var(--sky)}
   <p class="small"><b>Privacy:</b> the app sends no usage data. It checks its licence by asking this site for a file named after a one-way code made from your TV's MAC address; the MAC itself is not sent. To issue a licence the developer keeps a private record of the MAC you send, used only for that and never shared or sold; ask the person who gave you the app to have it deleted (the app then locks again). The record is kept only while the licence exists. Neither the app nor this site uses cookies. This site is hosted on GitHub Pages, which may log visitors' IP addresses under GitHub's own privacy statement.</p>
   <p class="small"><b>Licence:</b> one TV, for use only. No reselling, rebranding, modified copies or getting around the licence check; a licence used to sell IPTV subscriptions or content is cancelled. Ultra C hosts no content, so takedown requests go to the provider of the stream. What the app shows depends only on your playlist: use your provider's and TV's parental controls. Terms governed by Romanian law, without limiting your consumer rights where you live. Open-source parts: mpegts.js (Apache-2.0), Solid (MIT) · <a href="licenses.txt">licence texts</a>.</p>
   <p class="small"><b>Your content:</b> you alone are responsible for what you add and watch. Add only content you own or have permission to use, follow the laws that apply to you, and don't use Ultra C to stream or download copyrighted material without permission. As far as the law allows, the developer is not liable for any loss from using the app or the content you access, and you cover the costs of claims caused by content you added; liability that the law does not allow to be limited (such as for fraud, or death or injury caused by negligence) is not limited, and your non-waivable consumer rights stay. Claims must be brought within one year, unless your country's law gives longer. If any part of the terms is unenforceable, the rest still applies.</p>
-  <p class="small">Full terms: in the app under Settings › About, and at <a href="https://github.com/dnick90/ultra-c-apps#terms-of-use">github.com/dnick90/ultra-c-apps</a>. LG and webOS are trademarks of LG Electronics; Homebrew Channel and webOS Dev Manager are independent open-source projects.</p>
+  <p class="small"><a href="https://github.com/dnick90/ultra-c-apps#terms-of-use"><b>Terms of Use</b></a> (full text), also in the app under Settings › About. LG and webOS are trademarks of LG Electronics; Homebrew Channel and webOS Dev Manager are independent open-source projects.</p>
 </div></footer>
 <script>{
   const b = document.getElementById('copy'), t = document.getElementById('repo').textContent;

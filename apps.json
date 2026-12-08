@@ -23,9 +23,9 @@
         "sourceUrl": "https://dnick90.github.io/ultra-c-apps/",
         "rootRequired": false,
         "ipkUrl": "https://dnick90.github.io/ultra-c-apps/com.ultraglass.c_1.0.8_all.ipk",
-        "ipkSize": 256840,
+        "ipkSize": 256844,
         "ipkHash": {
-          "sha256": "8594434dba4a46c2075897d0079b18b1ab40cd00d27ed9daefb78b8cbdf783db"
+          "sha256": "53cabf5af6912b487c228977ccb28de798312ddb2c6ef458bebf6b1cb99e3f12"
         }
       },
       "shortDescription": "IPTV player for Xtream and M3U playlists",
