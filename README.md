@@ -1,9 +1,9 @@
 # Ultra C
 
-An IPTV player for LG webOS TVs (Xtream and M3U playlists). Version 1.0.9.
+An IPTV player for LG webOS TVs (Xtream and M3U playlists). Version 1.0.10.
 
 ## No content included
-Ultra C comes with no content: bring your own playlist, we don't include any channels or content. We don't sell IPTV subscriptions, channel packages or content, we don't condone piracy, and we are not responsible for what users add to it. Use it only for legal purposes and with content you are authorised to watch.
+Ultra C comes with no content: bring your own playlist you're authorised to watch, we don't include any channels or content. We don't sell IPTV subscriptions, channel packages or content, we don't condone piracy, and we are not responsible for what users add to it. Use it only for legal purposes and with content you are authorised to watch.
 
 - We don't provide, host or include any channels, playlists, streams or other content.
 - We don't sell or resell IPTV subscriptions, channel packages or playlists, and we don't recommend providers.
@@ -18,7 +18,7 @@ Ultra C comes with no content: bring your own playlist, we don't include any cha
 ## Terms of use
 _Last updated: 8 December 2026_
 
-Ultra C comes with no content: bring your own playlist, we don't include any channels or content. We don't sell IPTV subscriptions, channel packages or content, we don't condone piracy, and we are not responsible for what users add to it. Use it only for legal purposes and with content you are authorised to watch.
+Ultra C comes with no content: bring your own playlist you're authorised to watch, we don't include any channels or content. We don't sell IPTV subscriptions, channel packages or content, we don't condone piracy, and we are not responsible for what users add to it. Use it only for legal purposes and with content you are authorised to watch.
 
 **Legal use only.** By installing or using Ultra C you confirm that you understand and accept these terms. You may use it only for:
 - Your own personal media and playlists, including a home media server
