@@ -1,6 +1,6 @@
 # Ultra C
 
-An IPTV player for LG webOS TVs (Xtream and M3U playlists). Version 1.0.6.
+An IPTV player for LG webOS TVs (Xtream and M3U playlists). Version 1.0.7.
 
 ## No content included
 Ultra C comes with no content: bring your own playlist, we don't include any channels or content. We don't sell IPTV subscriptions, channel packages or content, we don't condone piracy, and we are not responsible for what users add to it. Use it only for legal purposes and with content you are authorised to watch.
