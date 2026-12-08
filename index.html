@@ -42,6 +42,11 @@ a{color:var(--sky)}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 40px}
 .qa dt{font-weight:600;margin-top:14px}.qa dd{margin:4px 0 0;color:var(--dim)}
 .small{font-size:14px;color:var(--dim)}
+.notice{background:color-mix(in srgb,var(--pink) 7%,var(--band));border-block:1px solid color-mix(in srgb,var(--pink) 35%,transparent)}
+.dont{margin:0 0 16px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px}
+.dont li{position:relative;padding-left:26px}
+.dont li::before{content:'✕';position:absolute;left:0;color:var(--pink);font-weight:700}
+@media(max-width:820px){.dont{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:820px){.hero,.stage,.grid2{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
@@ -66,6 +71,18 @@ a{color:var(--sky)}
     </g>
   </svg>
 </div></header>
+
+<section class="band notice"><div class="wrap">
+  <h2>Ultra C comes with no content</h2>
+  <p class="lead">Bring your own playlist: Ultra C is a player only, and we don't include any channels or content. We don't sell IPTV subscriptions, channels or content, we don't condone piracy, and we are not responsible for what users add to it.</p>
+  <ul class="dont">
+    <li>We don't provide, host or include any channels, playlists, streams or other content.</li>
+    <li>We don't sell or resell IPTV subscriptions, channel packages or playlists, and we don't recommend providers.</li>
+    <li>We have no connection with any IPTV provider, and we endorse none.</li>
+    <li>You supply your own content, from a provider you choose.</li>
+  </ul>
+  <p class="small"><b>Copies and sellers:</b> Ultra C is published only on this site. Any website, seller or app that uses the Ultra C name or look to sell IPTV subscriptions, channel packages or "Ultra C with channels" is not connected with us. We don't recognise or support any purchase made through them, and an Ultra C licence never includes channels or content.</p>
+</div></section>
 
 <section class="band alt"><div class="wrap stage">
   <div><div class="tag">Stage 1 · on the TV</div><h2>Turn on Developer Mode</h2><p class="sub">This is LG's own tool for installing apps that aren't in the LG store. No rooting, nothing is changed on the TV.</p></div>
@@ -131,7 +148,8 @@ a{color:var(--sky)}
 
 <footer class="band"><div class="wrap">
   <h2>Terms in short</h2>
-  <p class="lead">Ultra C is a player only: it includes no channels, playlists or content. Use it only for legal purposes and with content you are authorised to watch. Logos, team names and trademarks shown in the app belong to their owners. Your provider's details stay on your TV, and there is no account, advertising or tracking.</p>
+  <p class="lead">Ultra C is a player only: it includes no channels, playlists or content. Use it only for legal purposes and with content you are authorised to watch. Logos, team names and trademarks shown in the app belong to their owners. Your provider's details stay on your TV, and there is no account, advertising, analytics or tracking.</p>
+  <p class="small"><b>Privacy:</b> the app sends no usage data. It checks its licence by asking this site for a file named after a one-way code made from your TV's MAC address; the MAC itself is not sent. To issue a licence the developer keeps a private record of the MAC you send, used only for that and never shared or sold; ask the person who gave you the app to have it deleted (the app then locks again). This site is hosted on GitHub Pages, which may log visitors' IP addresses under GitHub's own privacy statement.</p>
   <p class="small">Full terms: in the app under Settings › About, and at <a href="https://github.com/dnick90/ultra-c-apps#terms-of-use">github.com/dnick90/ultra-c-apps</a>. LG and webOS are trademarks of LG Electronics; Homebrew Channel and webOS Dev Manager are independent open-source projects.</p>
 </div></footer>
 <script>{
